@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8f6">
+    <meta name="description" content="Un petit coup de pouce pour les crushs secrets et les belles histoires.">
+    <title>Deux — les belles histoires commencent ici</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigation principale">
+        <a class="brand" href="#" aria-label="Deux, accueil">
+          <span class="brand-mark" aria-hidden="true">d.</span>
+          <span>deux<span class="brand-period">.</span></span>
+        </a>
+        <p class="sidebar-caption">LES PETITES HISTOIRES</p>
+        <nav class="navigation" id="navigation">
+          <button class="nav-item active" type="button" data-view="crush" aria-current="page"><span aria-hidden="true">♡</span> Crush secret</button>
+          <button class="nav-item" type="button" data-view="coach"><span aria-hidden="true">✳</span> Coach de messages</button>
+          <button class="nav-item" type="button" data-view="match"><span aria-hidden="true">♡</span> Crush mutuel <span class="nav-dot" aria-label="Nouveau"></span></button>
+          <button class="nav-item" type="button" data-view="space"><span aria-hidden="true">☼</span> Notre espace</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="privacy-note"><span aria-hidden="true">⌑</span><p><strong>Ton jardin secret.</strong><br>Tout reste dans cette démo, rien n'est envoyé.</p></div>
+          <div class="profile-mini"><span class="avatar avatar-you">L</span><span><strong>Léa</strong><small>Mode démo</small></span><span class="more" aria-hidden="true">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <header class="topbar">
+          <div class="breadcrumbs"><span>Ton espace</span><span aria-hidden="true">/</span><strong id="page-label">Crush secret</strong></div>
+          <div class="topbar-right"><span class="demo-pill"><span></span> Démo interactive</span><button class="icon-button" type="button" aria-label="Aide" title="Tous les profils et échanges sont fictifs">?</button></div>
+        </header>
+        <div class="mobile-brand"><a class="brand" href="#"><span class="brand-mark">d.</span><span>deux<span class="brand-period">.</span></span></a><span class="demo-pill"><span></span> Démo</span></div>
+        <div id="view-root" class="view-root" aria-live="polite"></div>
+        <nav class="mobile-nav" aria-label="Navigation principale">
+          <button class="mobile-nav-item active" type="button" data-view="crush"><span aria-hidden="true">♡</span><small>Crush</small></button>
+          <button class="mobile-nav-item" type="button" data-view="coach"><span aria-hidden="true">✳</span><small>Coach</small></button>
+          <button class="mobile-nav-item" type="button" data-view="match"><span aria-hidden="true">💞</span><small>Match</small></button>
+          <button class="mobile-nav-item" type="button" data-view="space"><span aria-hidden="true">☼</span><small>À deux</small></button>
+        </nav>
+        <footer class="footer-note">Un prototype bienveillant · Profils, réponses et messages entièrement fictifs</footer>
+      </main>
+    </div>
+  </body>
+</html>
